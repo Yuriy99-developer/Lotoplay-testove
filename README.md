@@ -1,0 +1,1 @@
+# Lotoplay-testove
