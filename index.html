@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+        integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&family=Montserrat:wght@100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/css/styles.css">
+    <title>Гурт «Грим та Грім»</title>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="logo">G&G</a>
+            <nav class="main-nav">
+                <a class="about" href="#about">Про гурт</a>
+                <a class="concerts" href="#concerts">Концерти</a>
+                <a class="gallery" href="#gallery">Галерея</a>
+                <a class="contact" href="#contact">Контакти</a>
+            </nav>
+        </div>
+    </header>
+    <section class="hero">
+        <div class="hero-inner container">
+            <h1>Гурт «Грим та Грім»</h1>
+            <p class="lead">Справжній український рок, який гуркоче в серці.</p>
+            <p>«Грим та Грім» — це поєднання <span>потужних</span> гітарних рифів, чесних текстів і вибухової енергії
+                сцени. Ми граємо для тих, хто цінує живий звук, свободу та силу музики.</p>
+            <p><span>Наші концерти</span> — це завжди контакт з залом, драйв і емоції. Приєднуйся до нас на найближчих
+                виступах і відчуй цей саунд наживо!</p>
+            <button class="btn btn-primary" href="#concerts">ЗАКАЗАТИ КВИТОК</a>
+        </div>
+    </section>
+    <section id="concerts" class="section container concerts">
+        <div class="card concerts-card">
+            <table class="concerts-table">
+                <thead>
+                    <tr>
+                        <th>Найближчі концерти</th>
+                    </tr>
+                    <tr>
+                        <th>Місто / Заклад</th>
+                        <th>К-сть місць</th>
+                        <th>Дата і час</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Київ — Docking-G Pub</td>
+                        <td>250</td>
+                        <td>25.10.2025, 19:00</td>
+                        <td><button class="btn btn-ghost">Замовити квиток</button></td>
+                    </tr>
+                    <tr>
+                        <td>Львів — !FESTrepublic</td>
+                        <td>400</td>
+                        <td>01.11.2025, 20:00</td>
+                        <td><button class="btn btn-ghost">Замовити квиток</button></td>
+                    </tr>
+                    <tr>
+                        <td>Одеса — Зелен театр</td>
+                        <td>700</td>
+                        <td>09.11.2025, 19:30</td>
+                        <td><button class="btn btn-ghost">Замовити квиток</button></td>
+                    </tr>
+                    <tr>
+                        <td>Харків — ArtZavod</td>
+                        <td>500</td>
+                        <td>16.11.2025, 19:00</td>
+                        <td><button class="btn btn-ghost">Замовити квиток</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+    <section id="members" class="section container members">
+        <h2>Учасники гурту</h2>
+        <div class="grid members-grid">
+            <figure class="member">
+                <img src="images/member-1.jpg" alt="Миколам — гітара">
+                <figcaption>Миколам — гітара</figcaption>
+            </figure>
+            <figure class="member">
+                <img src="images/member-2.jpg" alt="Олена — вокал">
+                <figcaption>Олена — вокал</figcaption>
+            </figure>
+            <figure class="member">
+                <img src="images/member-3.jpg" alt="Тарас — барабани">
+                <figcaption>Тарас — барабани</figcaption>
+            </figure>
+        </div>
+    </section>
+    <section id="about" class="section container about">
+        <h2>Наша історія</h2>
+        <div class="about-inner">
+            <div class="about-text">
+                <p>«Грим та Грім» народився з бажання створювати музику...</p>
+                <p>Короткий опис, що відповідає тексту на макеті.</p>
+            </div>
+            <div class="about-image">
+                <img src="images/about.jpg" alt="Концерт">
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="section container contact">
+        <h2>Зв'язись з нами</h2>
+        <div class="contact-inner">
+            <form class="contact-form">
+                <div class="form-row">
+                    <input placeholder="Ім'я" />
+                    <input placeholder="Email" />
+                </div>
+                <textarea placeholder="Розкажи про свої ідеї..."></textarea>
+                <button class="btn btn-primary" type="submit">Відправити</button>
+            </form>
+            <div class="map">
+                <!-- Вставте iframe google maps або статичне зображення -->
+                <img src="images/map-placeholder.png" alt="Мапа" />
+            </div>
+        </div>
+    </section>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>© 2025 «Грим та Грім»</div>
+            <div>booking@lotoplay • +38 (099) 123-45-67</div>
+        </div>
+    </footer>
+</body>
+
+</html>
